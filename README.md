@@ -227,5 +227,5 @@ GitHub: https://github.com/shriyathewww/caresaathi
 
 **CareSaathi © 2026**
 
-*Care that listens. Families that stay connected.*# caresaathi
-A voice-first healthcare companion for elderly people and their family caregivers.
+
+*Care that listens. Families that stay connected.*
